@@ -33,7 +33,7 @@ The languages, tools & applications I currently use in my daily workflow.
 
 ### CMS
 
-![Wagtail](https://img.shields.io/badge/wagtail-%232E7EEA.svg?style=for-the-badge&logo=wagtail&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
+![Wagtail](https://img.shields.io/badge/wagtail-%232E7EEA.svg?style=for-the-badge&logo=wagtail&logoColor=white&v=2) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
 
 ### Testing & QA:
 
@@ -41,9 +41,9 @@ The languages, tools & applications I currently use in my daily workflow.
 
 ### Accessibility:
 
-![WCAG 2.1 AA](https://img.shields.io/badge/WCAG_2_-005A9C?style=for-the-badge&logoColor=white)
-![ARIA](https://img.shields.io/badge/ARIA-005A9C?style=for-the-badge&logo=w3c&logoColor=white)
-![Axe--core](https://img.shields.io/badge/Axe--core-663399?style=for-the-badge&logoColor=white)
+![WCAG 2.1 AA](https://img.shields.io/badge/WCAG_2.1_AA-005A9C.svg?style=for-the-badge&logo=w3c&logoColor=white&v=2)
+![ARIA](https://img.shields.io/badge/ARIA-005A9C.svg?style=for-the-badge&logo=w3c&logoColor=white&v=2)
+![Axe-core](https://img.shields.io/badge/Axe--core-663399.svg?style=for-the-badge&logoColor=white&v=2)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white)
 
 ### Tools & Workflow:
